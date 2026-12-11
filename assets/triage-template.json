@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "C01",
+  "records": [
+    {
+      "id": "R1",
+      "text": "研究设计：……"
+    }
+  ],
+  "items": [
+    {
+      "id": "O1",
+      "status": "fact",
+      "statement": "提纲原句",
+      "evidence_ids": ["R1"],
+      "evidence_quotes": ["记录中的逐字依据"],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联",
+      "risks": []
+    }
+  ],
+  "summary": {
+    "fact": 1,
+    "unverified": 0,
+    "future": 0,
+    "limitation": 0
+  },
+  "word_range": [800, 1200],
+  "style": "中文期刊论文讨论部分；第三人称；学术、克制"
+}

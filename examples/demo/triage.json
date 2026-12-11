@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "P01-DEMO",
+  "records": [
+    {
+      "id": "R1",
+      "text": "研究设计：单中心前瞻性队列，纳入 412 名 60 岁以上社区老年人，随访 24 个月。"
+    },
+    {
+      "id": "R2",
+      "text": "主要结果：基线睡眠时长不足 6 小时组 24 个月 MoCA 评分下降 1.8 分（95% CI 0.6–3.0）；睡眠时长 7 小时及以上组下降 0.4 分（95% CI −0.5–1.3）；组间差异 1.4 分（95% CI 0.2–2.6，p=0.03）。"
+    },
+    {
+      "id": "R3",
+      "text": "调整年龄、教育年限、抑郁症状与合并症后，睡眠时长与 MoCA 变化的关联仍然存在（β=1.2，95% CI 0.1–2.3）。"
+    },
+    {
+      "id": "R4",
+      "text": "阴性结果：睡眠时长与执行功能子量表之间未观察到显著关联（p=0.41）；未观察到睡眠时长与认知变化之间的非线性关系（p=0.28）。"
+    },
+    {
+      "id": "R5",
+      "text": "亚组分析：男性中的关联强于女性（交互 p=0.04）；女性样本 158 人。"
+    },
+    {
+      "id": "R6",
+      "text": "测量：睡眠时长由参与者自报；腕表监测仅覆盖 86 名子样本。"
+    },
+    {
+      "id": "R7",
+      "text": "认知评估：两次测评之间存在平均 0.8 分的练习效应。"
+    },
+    {
+      "id": "R8",
+      "text": "已报告局限：单中心设计；随访 24 个月；睡眠时长自报；残余混杂不能排除。"
+    }
+  ],
+  "items": [
+    {
+      "id": "O1",
+      "status": "fact",
+      "statement": "主要发现：短睡眠组 MoCA 下降更多，组间差异 1.4 分（p=0.03）",
+      "evidence_ids": [
+        "R2"
+      ],
+      "evidence_quotes": [
+        "主要结果：基线睡眠时长不足 6 小时组 24 个月 MoCA 评分下降 1.8 分（95% CI 0.6–3.0）；睡眠时长 7 小时及以上组下降 0.4 分（95% CI −0.5–1.3）；组间差异 1.4 分（95% CI 0.2–2.6，p=0.03）。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联，不写因果",
+      "risks": []
+    },
+    {
+      "id": "O2",
+      "status": "fact",
+      "statement": "调整混杂后关联仍存在（β=1.2）",
+      "evidence_ids": [
+        "R3"
+      ],
+      "evidence_quotes": [
+        "调整年龄、教育年限、抑郁症状与合并症后，睡眠时长与 MoCA 变化的关联仍然存在（β=1.2，95% CI 0.1–2.3）。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联，不写因果",
+      "risks": []
+    },
+    {
+      "id": "O3",
+      "status": "fact",
+      "statement": "执行功能子量表无显著关联（p=0.41），无非线性关系（p=0.28）",
+      "evidence_ids": [
+        "R4"
+      ],
+      "evidence_quotes": [
+        "阴性结果：睡眠时长与执行功能子量表之间未观察到显著关联（p=0.41）；未观察到睡眠时长与认知变化之间的非线性关系（p=0.28）。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联，不写因果",
+      "risks": []
+    },
+    {
+      "id": "O4",
+      "status": "fact",
+      "statement": "男性关联更强（交互 p=0.04），女性样本 158 人",
+      "evidence_ids": [
+        "R5"
+      ],
+      "evidence_quotes": [
+        "亚组分析：男性中的关联强于女性（交互 p=0.04）；女性样本 158 人。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联，不写因果",
+      "risks": []
+    },
+    {
+      "id": "O5",
+      "status": "fact",
+      "statement": "自报睡眠与腕表子样本 86 人；练习效应 0.8 分",
+      "evidence_ids": [
+        "R6",
+        "R7"
+      ],
+      "evidence_quotes": [
+        "测量：睡眠时长由参与者自报；腕表监测仅覆盖 86 名子样本。",
+        "认知评估：两次测评之间存在平均 0.8 分的练习效应。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "肯定句 + 适用条件 + 数值；观察性设计只写关联，不写因果",
+      "risks": []
+    },
+    {
+      "id": "O6",
+      "status": "limitation",
+      "statement": "局限：单中心、24 个月随访、自报睡眠、残余混杂",
+      "evidence_ids": [
+        "R8"
+      ],
+      "evidence_quotes": [
+        "已报告局限：单中心设计；随访 24 个月；睡眠时长自报；残余混杂不能排除。"
+      ],
+      "strength": "supported",
+      "allowed_wording": "写具体限制（设计、样本、测量、随访），不写没有对象的“存在一定局限”",
+      "risks": []
+    },
+    {
+      "id": "O7",
+      "status": "unverified",
+      "statement": "本研究未测量夜间光照，这是一个重要缺陷",
+      "evidence_ids": [],
+      "evidence_quotes": [],
+      "strength": "open",
+      "allowed_wording": "只能写“尚不清楚 / 需进一步验证”，不能写成研究缺陷",
+      "risks": [
+        "提纲把待核实问题写成了研究缺陷或强断言；正文只能写成开放问题"
+      ]
+    },
+    {
+      "id": "O8",
+      "status": "unverified",
+      "statement": "夜间光照、午睡是否影响关联，尚无数据",
+      "evidence_ids": [],
+      "evidence_quotes": [],
+      "strength": "open",
+      "allowed_wording": "只能写“尚不清楚 / 需进一步验证”，不能写成研究缺陷",
+      "risks": []
+    },
+    {
+      "id": "O9",
+      "status": "future",
+      "statement": "后续可结合客观睡眠监测与更长随访",
+      "evidence_ids": [],
+      "evidence_quotes": [],
+      "strength": "plan",
+      "allowed_wording": "放在最后，用“后续可……”；不写成已经完成的发现",
+      "risks": []
+    }
+  ],
+  "summary": {
+    "fact": 5,
+    "unverified": 2,
+    "future": 1,
+    "limitation": 1
+  },
+  "word_range": [
+    650,
+    1000
+  ],
+  "style": "中文期刊论文讨论部分；学术、克制；不使用第一人称；不出现“我们”"
+}

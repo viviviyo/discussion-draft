@@ -1,0 +1,36 @@
+{
+  "skill": "discussion-draft",
+  "version": "1.0.0",
+  "generated_at": "2026-12-11T17:09:32+08:00",
+  "input": "",
+  "commands": [
+    "python scripts/discussion.py triage input.json --out triage.json",
+    "python scripts/discussion.py check draft.md input.json --triage triage.json --out check.md",
+    "python scripts/discussion.py bundle draft.md input.json --triage triage.json --outdir <output>"
+  ],
+  "triage": {
+    "fact": 5,
+    "unverified": 2,
+    "future": 1,
+    "limitation": 1
+  },
+  "word_count": {
+    "cjk": 630,
+    "words": 58,
+    "total": 688,
+    "range": [
+      650,
+      1000
+    ]
+  },
+  "check": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "status": "success",
+  "limitations": [
+    "只使用给定记录与提纲，不联网。",
+    "初稿的事实覆盖与边界检查由脚本完成，语义质量仍需人工复核。",
+    "未提供的数据不补造；待核实问题只写成开放问题。"
+  ]
+}
