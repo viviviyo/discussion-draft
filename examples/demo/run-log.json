@@ -1,8 +1,8 @@
 {
   "skill": "discussion-draft",
   "version": "1.0.0",
-  "generated_at": "2026-12-11T17:09:32+08:00",
-  "input": "",
+  "generated_at": "2026-12-11T17:12:44+08:00",
+  "input": "examples\\demo\\input.json",
   "commands": [
     "python scripts/discussion.py triage input.json --out triage.json",
     "python scripts/discussion.py check draft.md input.json --triage triage.json --out check.md",

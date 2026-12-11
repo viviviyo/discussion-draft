@@ -180,6 +180,8 @@ def triage_items(outline: list[dict], records: list[dict]) -> list[dict]:
             strength = "open"
             if re.search(r"缺陷|不足|严重|重大|导致|证明|必然", text):
                 risks.append("提纲把待核实问题写成了研究缺陷或强断言；正文只能写成开放问题")
+            if not linked:
+                risks.append("尚无对应数据；正文只能写成开放问题或删除，不能写成研究缺陷")
         elif status == "future":
             strength = "plan"
         elif status == "limitation":
@@ -450,8 +452,11 @@ def cmd_bundle(args) -> int:
 
     evidence = []
     for it in triage.get("items", []):
-        for quote in it.get("evidence_quotes", []):
-            evidence.append({"id": it["id"], "source": it.get("evidence_ids", [""])[0], "quote": quote})
+        quotes = it.get("evidence_quotes", [])
+        ids = it.get("evidence_ids", [])
+        for index, quote in enumerate(quotes):
+            source = ids[index] if index < len(ids) else (ids[0] if ids else "")
+            evidence.append({"id": it["id"], "source": source, "quote": quote})
 
     md_path = os.path.join(out_root, "discussion.md")
     with open(md_path, "w", encoding="utf-8") as fh:
@@ -471,7 +476,7 @@ def cmd_bundle(args) -> int:
         "skill": "discussion-draft",
         "version": VERSION,
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
-        "input": data.get("_case_path", ""),
+        "input": args.input,
         "commands": [
             "python scripts/discussion.py triage input.json --out triage.json",
             "python scripts/discussion.py check draft.md input.json --triage triage.json --out check.md",

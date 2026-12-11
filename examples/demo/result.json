@@ -31,7 +31,7 @@
     },
     {
       "id": "O5",
-      "source": "R6",
+      "source": "R7",
       "quote": "认知评估：两次测评之间存在平均 0.8 分的练习效应。"
     },
     {
@@ -42,7 +42,9 @@
   ],
   "status": "success",
   "uncertainties": [
-    "O7：提纲把待核实问题写成了研究缺陷或强断言；正文只能写成开放问题"
+    "O7：提纲把待核实问题写成了研究缺陷或强断言；正文只能写成开放问题",
+    "O7：尚无对应数据；正文只能写成开放问题或删除，不能写成研究缺陷",
+    "O8：尚无对应数据；正文只能写成开放问题或删除，不能写成研究缺陷"
   ],
   "outputs": [
     "C:\\Users\\LEGION\\Desktop\\参赛\\submission_p2b\\discussion-draft\\examples\\demo\\discussion.md"
