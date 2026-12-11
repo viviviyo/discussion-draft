@@ -1,7 +1,7 @@
 {
   "skill": "discussion-draft",
-  "version": "1.0.0",
-  "generated_at": "2026-12-11T17:12:44+08:00",
+  "version": "2.0.0",
+  "generated_at": "2026-12-11T17:35:26+08:00",
   "input": "examples\\demo\\input.json",
   "commands": [
     "python scripts/discussion.py triage input.json --out triage.json",
